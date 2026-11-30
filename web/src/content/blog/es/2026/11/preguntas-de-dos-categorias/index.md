@@ -7,7 +7,6 @@ categories: [bloques-de-construccion]
 tags: ["EchidnaBlack2", "EchidnaML", "Servomotor", "LED", "Juegos"]
 image: ./preguntas-dos-categorias.png
 imageAlt: "El erizo de Echidna con una pieza de construcción, junto al juego de preguntas: una base de piezas grises y amarillas con el servomotor y su indicador en el centro."
-draft: true
 ---
 
 En este proyecto os proponemos construir un juego de preguntas para repasar en clase. En pantalla aparece una palabra y hay que decidir a cuál de las dos categorías pertenece pulsando uno de los dos botones de la EchidnaBlack2. En nuestro ejemplo repasamos el aparato locomotor: cada palabra es un hueso o un músculo.
