@@ -110,6 +110,7 @@ Las alternativas valoradas y los motivos de la elección están en [`analisis-pr
 - [ ] **Enlace roto en ¿Hace calor aquí?**: en «Créditos», la descarga «Ficha XY-Grid» apunta a `Alhambra2.sb3`, que no existe; hay que conseguir el fichero o quitar el enlace en el `.elp` y volver a exportar.
 - [ ] **Entradas del blog por completar**: 4 sin portada (¡Volvemos a esLibre!, esLibre 2023, Cultura Maker 22 e Inteligencia artificial con Echidna).
 - [ ] **Revisar las entradas importadas**: en Arte cinético, «Archivo sb3» enlaza al PDF de la plantilla (error de la web anterior): falta el enlace al `.sb3`.
+- [ ] **Cómo escribir «led»**: el [DPD de la RAE](https://www.rae.es/dpd/led) recomienda la minúscula y el plural con «s» («led», «leds» o «ledes»). La web usa «LED» en mayúscula: el plural sin «s» («los LED») en 22 sitios y «LEDs» en 7. Además, «LED» aparece en los títulos de las fichas de hardware y en la etiqueta del blog. Falta decidir si se cambia a «led» y «leds», y si solo en el texto o también en títulos y etiqueta. Mientras tanto, la entrada «Preguntas de dos categorías» usa «LEDs» como plural.
 - [ ] Buscar la imagen perdida del blog `Icono_Scratch-1024x948.png` (*EchidnaScratch, el erizo y el gato se hacen amigos*): no está en la caché de la importación (`herramientas/wp-import/.cache/`) ni ya en WordPress; queda el backup de `wp-content/uploads`. Al importar se quitó de la entrada; si aparece, volver a ponerla.
 
 ### Diseño
