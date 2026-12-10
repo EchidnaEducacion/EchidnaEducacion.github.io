@@ -5,6 +5,7 @@ import Cabecera from '../components/Cabecera.astro';
 import Pie from '../components/Pie.astro';
 import { Font } from 'astro:assets';
 import { url } from '../lib/url';
+import { conVersion } from '../lib/version';
 
 interface Props {
   title: string;
@@ -74,7 +75,7 @@ const goatcounter = import.meta.env.PUBLIC_GOATCOUNTER_CODE;
 <Font cssVariable="--font-head" preload />
 <Font cssVariable="--font-mono" />
 <Font cssVariable="--font-brand" />
-<link rel="stylesheet" href={url("assets/css/echidna.css")}>
+<link rel="stylesheet" href={conVersion("assets/css/echidna.css")}>
 {goatcounter && <script is:inline async data-goatcounter={`https://${goatcounter}.goatcounter.com/count`} src="https://gc.zgo.at/count.js"></script>}
 </head>
 <body data-section={section}>
@@ -83,7 +84,7 @@ const goatcounter = import.meta.env.PUBLIC_GOATCOUNTER_CODE;
 <Cabecera section={section} />
 <slot />
 <Pie />
-<script is:inline src={url("assets/js/echidna.js")}></script>
+<script is:inline src={conVersion("assets/js/echidna.js")}></script>
 </div>
 </body>
 </html>
