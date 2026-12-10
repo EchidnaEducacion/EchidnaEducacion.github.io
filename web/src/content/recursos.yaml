@@ -214,3 +214,13 @@
   url: https://formacionsabi.es/recurso/conexin-natural-paneles-interactivos/
   image: ./recursos/docentes-cp-sabi.jpg
   order: 2
+
+- id: docentes-sda-andalucia
+  title: Situaciones de aprendizaje de la Junta de Andalucía
+  description: Siete situaciones de aprendizaje de Primaria y Secundaria del programa Código Escuela 4.0, cada una con su guía didáctica y su recurso para el alumnado.
+  audience: docentes
+  environment: Comunidad
+  type: Situaciones de aprendizaje
+  url: /docentes/situaciones-aprendizaje-andalucia/
+  image: ./recursos/docentes-sda-andalucia.jpg
+  order: 3

@@ -23,7 +23,7 @@ interface Props {
   /** Equipo que se muestra después del texto */
   team?: { collection: 'autores'; id: string }[];
   /** Tarjetas de enlace que se muestran después del texto */
-  cards?: { title: string; text: string; href: string; image?: ImageMetadata; group?: string }[];
+  cards?: { title: string; text: string; href?: string; image?: ImageMetadata; group?: string; links?: { label: string; href: string }[] }[];
   /** Título del apartado de tarjetas; sin él, las tarjetas van sin título */
   cardsTitle?: string;
   /** Tarjetas por fila cuando van a todo el ancho */

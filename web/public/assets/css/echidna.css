@@ -384,6 +384,9 @@ main { flex: 1; }
 .card__text { color: var(--muted); margin: 0; font-size: .98rem; }
 .card__meta { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; padding-top: .4rem; }
 .card__meta .chip { position: relative; z-index: 2; }
+/* Botones al pie de una tarjeta con varios enlaces (campo `links` de `cards`) */
+.card__links { list-style: none; margin: 0; padding: .6rem 0 0; gap: .5rem; }
+.card__links .btn { position: relative; z-index: 2; }
 .card--row { flex-direction: row; }
 .card--row .ph { width: 38%; flex: none; --ratio: auto; }
 @media (max-width: 560px) { .card--row { flex-direction: column; } .card--row .ph { width: 100%; --ratio: 16/9; } }

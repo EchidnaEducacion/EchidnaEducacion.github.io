@@ -67,11 +67,13 @@ Estructura propuesta para la nueva web de Echidna. Las **URL** y las **plantilla
 │   │   └── 3.4 Recursos docentes de Snap!
 │   ├── Proyectos de inicio con Arduino IDE (título; tarjeta del material del alumnado, 2.4)
 │   │   └── 3.5 Guía docente (PDF)
-│   └── Otros recursos                      (título)
-│       ├── 3.6 Manual de usuario
-│       ├── 3.7 Modelos e impresión 3D
-│       ├── 3.8 Cómo colaborar
-│       └── 3.9 Comprobar la placa
+│   ├── Otros recursos                      (título)
+│   │   ├── 3.6 Manual de usuario
+│   │   ├── 3.7 Modelos e impresión 3D
+│   │   ├── 3.8 Cómo colaborar
+│   │   └── 3.9 Comprobar la placa
+│   └── Comunidad                           (título; recursos de otros, enlazados)
+│       └── 3.10 Situaciones de aprendizaje de la Junta de Andalucía
 ├── 4. Blog
 └── 5. Sobre el proyecto                    (menú desplegable)
     ├── 5.1 Quiénes somos
@@ -141,6 +143,7 @@ Pie (fuera del menú, en todas las páginas)
 | 2 | 3.7 Modelos e impresión 3D | `/docentes/impresion-3d/` | Página genérica |
 | 2 | 3.8 Cómo colaborar | `/docentes/colabora/` | Página genérica (incluye resumen de repositorios) |
 | 2 | 3.9 Comprobar la placa | `/docentes/comprobar-placa/` | Página genérica (enlaces a los repos de pruebas: `echidna-firmata-test` y `echidnablack2-arduino-test`) |
+| 2 | 3.10 Situaciones de aprendizaje de la Junta de Andalucía | `/docentes/situaciones-aprendizaje-andalucia/` | Página genérica con una tarjeta por situación (programa Código Escuela 4.0), agrupadas en Primaria y Secundaria, cada una con dos botones (`links`): guía didáctica y recurso |
 | 1 | Blog | `/blog/` | Listado / taxonomía |
 | 2 | Entradas | `/AAAA/MM/slug/` | Entrada de blog |
 | 2 | Categorías, etiquetas y autores | `/category/…/`, `/tag/…/`, `/author/…/` | Listado / taxonomía |

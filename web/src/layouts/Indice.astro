@@ -8,7 +8,7 @@ import { Image } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Base from './Base.astro';
 import CabeceraPagina from '../components/CabeceraPagina.astro';
-import { url } from '../lib/url';
+import { pestana, url } from '../lib/url';
 import { rutaDe } from '../lib/paginas';
 import { rutaHardware } from '../lib/hardware';
 
@@ -25,7 +25,7 @@ interface Props {
   /** Título del apartado de tarjetas de las hijas; sin él, las tarjetas van sin título */
   cardsTitle?: string;
   /** Tarjetas sueltas, que no son páginas hijas: { title, text, href, image?, group? } */
-  cards?: { title: string; text: string; href: string; image?: ImageMetadata; group?: string }[];
+  cards?: { title: string; text: string; href?: string; image?: ImageMetadata; group?: string; links?: { label: string; href: string }[] }[];
 }
 const { title, description, section, crumbs = [], ruta, headings = [], cardsTitle, cards = [] } = Astro.props;
 
@@ -40,7 +40,7 @@ const hijas: Hija[] = [
   .filter((h) => esHija(h.ruta) && (!('listed' in h.data) || h.data.listed))
   .sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title, 'es'));
 // Tarjetas: las de las hijas y, detrás, las sueltas. Las rutas internas llevan base; las URL externas, no.
-type Tarjeta = { href: string; titulo: string; texto: string; image?: ImageMetadata; group?: string };
+type Tarjeta = { href?: string; titulo: string; texto: string; image?: ImageMetadata; group?: string; links?: { label: string; href: string }[] };
 const enlace = (href: string) => (href.startsWith('/') ? url(href.slice(1)) : href);
 const tarjetas: Tarjeta[] = [
   ...hijas.map((h) => ({
@@ -50,7 +50,10 @@ const tarjetas: Tarjeta[] = [
     image: h.data.image,
     group: 'group' in h.data ? h.data.group : undefined,
   })),
-  ...cards.map((c) => ({ href: enlace(c.href), titulo: c.title, texto: c.text, image: c.image, group: c.group })),
+  ...cards.map((c) => ({
+    href: c.href && enlace(c.href), titulo: c.title, texto: c.text, image: c.image, group: c.group,
+    links: c.links?.map((l) => ({ label: l.label, href: enlace(l.href) })),
+  })),
 ];
 // Apartados de tarjetas: primero las que no tienen grupo (con cardsTitle, si lo hay) y después un apartado
 // por cada grupo, en el orden de su primera tarjeta. Con título de apartado, las tarjetas llevan h3.
@@ -116,8 +119,13 @@ const conIndice = headings.length > 0;
               </div>
             )}
             <div class="card__body">
-              <TituloTarjeta class="card__title"><a class="card__link" href={t.href}>{t.titulo}</a></TituloTarjeta>
+              <TituloTarjeta class="card__title">{t.href ? <a class="card__link" href={t.href}>{t.titulo}</a> : t.titulo}</TituloTarjeta>
               <p class="card__text">{t.texto}</p>
+              {t.links && t.links.length > 0 && (
+                <ul class="card__meta card__links">
+                  {t.links.map((l) => <li><a class="btn btn--sm btn--ghost" href={l.href} aria-label={`${l.label}: ${t.titulo}`} {...pestana(l.href)}>{l.label}</a></li>)}
+                </ul>
+              )}
             </div>
           </li>
         ))}

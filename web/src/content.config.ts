@@ -29,7 +29,14 @@ const paginas = defineCollection({
       // Tarjetas de enlace al final del texto: { title, text, href, image? }; href es una URL externa
       // o una ruta interna sin base (/ecosistema/)
       // En los índices, `group` pone la tarjeta bajo ese título, junto a las hijas del mismo grupo
-      cards: z.array(z.object({ title: texto(), text: texto(), href: texto(), image: image().optional(), group: texto().optional() })).default([]),
+      // Con `links` ({ label, href }), la tarjeta lleva un botón por enlace al pie y deja de ser un enlace
+      // entera; `href` es entonces opcional (situaciones de aprendizaje de Andalucía: guía didáctica y recurso)
+      cards: z.array(
+        z.object({
+          title: texto(), text: texto(), href: texto().optional(), image: image().optional(), group: texto().optional(),
+          links: z.array(z.object({ label: texto(), href: texto() })).optional(),
+        }).refine((c) => c.href || c.links?.length, 'Cada tarjeta necesita href o links'),
+      ).default([]),
       // Tarjetas por fila cuando van a todo el ancho (con imagen y sin lateral): 3 si no se indica
       cardsColumns: z.union([z.literal(3), z.literal(4)]).optional(),
       // Tarjeta lateral de resumen (como la ficha rápida de las fichas): { label, value }. Solo en
