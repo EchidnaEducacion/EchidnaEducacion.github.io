@@ -1,13 +1,12 @@
 ---
-title: Guitarra con MkMk
+title: Guitarra de papel con MkMk
 description: Guitarra de papel con un mosaico de polígonos y trastes de cinta de cobre que suena al tocarla, gracias al modo MkMk de la EchidnaBlack2.
-date: 2026-12-08
+date: 2026-12-10
 author: jorge-lobo
 categories: [manualidades]
 tags: ["EchidnaBlack2", "EchidnaML", "Makey Makey", "Música", "STEAM"]
 image: ./portada.png
 imageAlt: "Guitarra de papel con un mosaico naranja, gris y blanco y cuatro tiras de cobre, conectada a la placa EchidnaBlack2 con pinzas de cocodrilo: tres trastes a A0, A1 y A2, y la tira del cuerpo a MkMk I/O."
-draft: true
 ---
 
 Estos días estoy revisando las actividades de manualidades para darles un repaso y un nuevo formato. Y, al hacerlo, me he llevado una sorpresa: la [guitarra de papel](https://github.com/lobotic/Proyectitos/tree/master/Echidna/Guitarra). Lleva tiempo publicada en mi GitHub, con su vídeo, su presentación y su plantilla; la he llevado a talleres con la asociación Echidna; la he hecho con mi alumnado en muchas ocasiones; ¡incluso una vez mis alumnos y alumnas enseñaron a construirla a quienes visitaban nuestro stand en una feria de ciencias! Pero, por lo visto, nunca le había dedicado una entrada, ni en el blog de Echidna ni en el mío. Así que voy a aprovechar el descubrimiento para presentárosla y, de paso, enseñaros el aspecto provisional que tendrán estas actividades.
@@ -18,7 +17,7 @@ Hasta ahora, nuestras actividades se apoyaban en fotografías del proceso. En el
 
 ![Paso 1: una hoja A4 con dos guitarras dibujadas que se separan cortando con unas tijeras.](./paso1-plantilla.png)
 
-Lo primero es imprimir la [plantilla](/2026/12/guitarra-con-mkmk/plantilla-guitarra.png) y separar las dos guitarras que trae cada hoja. Si usáis cartulina fina o papel grueso, la guitarra aguantará mejor.
+Lo primero es imprimir la [plantilla](/2026/12/guitarra-de-papel-con-mkmk/plantilla-guitarra.png) y separar las dos guitarras que trae cada hoja. Si usáis cartulina fina o papel grueso, la guitarra aguantará mejor.
 
 ![Paso 2: la guitarra dividida en polígonos con líneas rectas trazadas con regla y lápiz.](./paso2-poligonos.png)
 
@@ -50,10 +49,10 @@ Aquí vemos el programa en EchidnaML. Al pulsar la bandera verde, elige la guita
 
 Como posibilidades de ampliación, os proponemos añadir más trastes hasta completar la escala (la placa tiene ocho [entradas MkMk](/ecosistema/echidnablack2/conexiones-mkmk/): A0, A1, A2, A3, A6, A7, D2 y D3), tocar una canción sencilla, probar otros instrumentos o programar un traste que toque un acorde. Y si se juntan varias guitarras… ¡ya tenéis una banda!
 
-Aquí os dejamos la [plantilla de la guitarra](/2026/12/guitarra-con-mkmk/plantilla-guitarra.png) y también la [presentación original](https://github.com/lobotic/Proyectitos/blob/master/Echidna/Guitarra/Guitarra.pdf) con fotografías de la construcción.
+Aquí os dejamos la [plantilla de la guitarra](/2026/12/guitarra-de-papel-con-mkmk/plantilla-guitarra.png) y también la [presentación original](https://github.com/lobotic/Proyectitos/blob/master/Echidna/Guitarra/Guitarra.pdf) con fotografías de la construcción.
 
 Y, como siempre, un vídeo en el que podéis ver la guitarra en funcionamiento:
 
 [Guitarra de papel con la EchidnaBlack2](https://www.youtube.com/watch?v=eJZJxQZQ-qY)
 
-Este es el aspecto que tendrán, de momento, nuestras actividades de manualidades. Todavía es provisional y seguimos dándole vueltas, así que nos encantaría conocer vuestra opinión. ¿Qué os parece el nuevo estilo? ¿Os resultan más claras las ilustraciones que las fotos? ¡[Contádnoslo](/contacta/)!
+Este es el aspecto que tendrán, de momento, nuestras actividades de manualidades. Todavía es provisional y seguimos dándole vueltas, así que nos encantaría conocer vuestra opinión. ¿Qué os parece el nuevo estilo? ¿Os resultan más claras las ilustraciones que las fotos? ¡Contádnoslo en [X](https://x.com/EchidnaSTEAM) o en [Instagram](https://www.instagram.com/echidnaeducacion)!

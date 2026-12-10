@@ -15,6 +15,7 @@ export function organizacion(site: URL) {
       'https://github.com/EchidnaEducacion',
       'https://www.youtube.com/channel/UCYmPpIWazAOc7dLs4CZEqew',
       'https://x.com/EchidnaSTEAM',
+      'https://www.instagram.com/echidnaeducacion',
     ],
   };
 }
