@@ -91,6 +91,15 @@
   importance: 2
   summary: Un apartado sobre Echidna en un módulo de formación sobre placas educativas.
 
+- id: ies-monterroso-placa-echidna-eso
+  title: La placa Echidna en la ESO
+  medium: IES Monterroso (Estepona)
+  date: "2025"
+  type: Materiales didácticos
+  url: https://digital.iesmonterroso.org/echidna/
+  importance: 3
+  summary: Materiales de un proyecto de la Junta de Andalucía con actividades para cada componente de la placa y un proyecto de IA para detectar micromachismos.
+
 - id: hisparob-ia-machine-learning
   title: I.A. con Echidna y machine learning
   medium: Hisparob
@@ -189,6 +198,15 @@
   url: https://www.youtube.com/watch?v=1o3yRVKM69Q
   importance: 3
   summary: Grabación de la presentación de la EchidnaShield en la feria de hardware abierto de A Coruña.
+
+- id: cep-montilla-robotica-primaria
+  title: "Robótica en Educación Primaria: Scratch, Echidna y Makey-Makey"
+  medium: CEP de Montilla (Junta de Andalucía)
+  date: "2019-10-08"
+  type: Curso
+  url: https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/201410GE011/
+  importance: 3
+  summary: Curso de 15 horas para docentes de Primaria que presenta Echidna y la lectura de sensores físicos con Scratch.
 
 - id: la-hora-maker-echidnashield
   title: Echidna Shield - una placa diseñada para la educación
