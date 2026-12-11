@@ -195,6 +195,16 @@
   image: ./recursos/docentes-fritzing.png
   order: 5
 
+- id: docentes-sb3-a-imagenes
+  title: Programas de EchidnaML a imágenes
+  description: Convierte los programas de un proyecto de EchidnaML (.sb3) en imágenes SVG y PNG, sin que el archivo salga de tu ordenador.
+  audience: docentes
+  environment: Otros recursos
+  type: Aplicación web
+  url: https://echidna.es/sb3-a-imagenes/
+  image: ./recursos/docentes-sb3-a-imagenes.svg
+  order: 6
+
 - id: docentes-catedu-libro-echidna
   title: Curso de CATEDU
   description: Libro del curso «Programa Arduino con Echidna» del Gobierno de Aragón, con la EchidnaBlack, mBlock, Echidna Scratch e inteligencia artificial.
