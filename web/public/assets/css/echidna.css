@@ -632,8 +632,11 @@ ul.img-cards { list-style: none; padding: 0; margin-top: 1.25rem; }
 .prose img:is([src*="/placa-conectada"], [src*="%2Fplaca-conectada"]) { width: min(100%, 425px); }
 /* Esquema eléctrico en el lateral de la ficha */
 .factsheet--schematic img { display: block; margin-inline: auto; max-height: 260px; width: auto; max-width: 100%; height: auto; border-radius: var(--radius); }
-/* Bloques de EchidnaML (imágenes bloque-*.png): todos a la misma altura, sea cual sea la captura */
-.prose img:is([src*="/bloque-"], [src*="%2Fbloque-"]) { height: 4rem; width: auto; max-width: 100%; object-fit: contain; object-position: left; }
+/* Bloques y programas de EchidnaML en SVG (de Rgraficos, a escala 1:1): a su tamaño natural, para que
+   el texto de los bloques mida lo mismo en todas las páginas; solo se reducen si no caben en la columna */
+.prose img:is([src*="/bloque-"], [src*="%2Fbloque-"], [src*="/programa-"], [src*="%2Fprograma-"]):is([src*=".svg"]) { width: auto; max-width: 100%; height: auto; }
+/* Capturas de bloques que aún son PNG (bloque-*.png): todas a la misma altura, sea cual sea la captura */
+.prose img:is([src*="/bloque-"], [src*="%2Fbloque-"]):not([src*=".svg"]) { height: 4rem; width: auto; max-width: 100%; object-fit: contain; object-position: left; }
 
 /* Actividad */
 .activity-code { display: inline-grid; place-items: center; min-width: 64px; height: 64px; padding: 0 .6rem; border-radius: 18px; background: var(--accent); color: var(--surface); font-family: var(--font-head); font-weight: 800; font-size: 1.3rem; }
