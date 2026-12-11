@@ -37,6 +37,15 @@
   importance: 3
   summary: La EchidnaBlack2 con sus situaciones de aprendizaje como propuesta completa para el aula.
 
+- id: junta-andalucia-situaciones-aprendizaje
+  title: Situaciones de aprendizaje de Código Escuela 4.0
+  medium: Junta de Andalucía
+  date: "2026"
+  type: Situación de aprendizaje
+  url: /docentes/situaciones-aprendizaje-andalucia/
+  importance: 4
+  summary: Siete situaciones de aprendizaje de Primaria y ESO con la EchidnaBlack2 y EchidnaML, cada una con su guía didáctica y su recurso para el alumnado.
+
 - id: junta-andalucia-ficha-echidnablack2
   title: Ficha técnica EchidnaBlack2
   medium: Junta de Andalucía

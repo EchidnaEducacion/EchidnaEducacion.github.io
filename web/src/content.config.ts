@@ -118,7 +118,8 @@ const publicaciones = defineCollection({
     // AAAA-MM-DD, AAAA-MM o AAAA
     date: z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/, 'Fecha en formato AAAA-MM-DD, AAAA-MM o AAAA'),
     type: texto(),
-    url: z.url(),
+    // Enlace externo; o una ruta interna (/…) si la web recoge la publicación en una página propia
+    url: z.union([z.url(), z.string().regex(/^\//, 'Ruta interna que empiece por /')]),
     importance: z.number().int().min(1).max(5),
     summary: texto(),
   }),
