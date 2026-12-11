@@ -58,13 +58,13 @@ Como los sensores de aparcamiento de los coches, el [zumbador](/ecosistema/echid
 
 **1. Medir los valores.** Este programa lee el sensor cada 0,2 s y guarda el valor en la variable *lecturaIR*. Si se marca la casilla de la variable, su valor se ve en el escenario.
 
-![Programa de EchidnaML: al hacer clic en la bandera verde, por siempre, dar a lecturaIR el valor de leer entrada analógica A2 y esperar 0,2 segundos.](./programa-lectura-infrarrojos.png)
+![Programa de EchidnaML: al hacer clic en la bandera verde, por siempre, dar a lecturaIR el valor de leer entrada analógica A2 y esperar 0,2 segundos.](./programa-sensor-ir-parking-1.svg)
 
 **2. Elegir los umbrales.** Con el programa en marcha, se pone un obstáculo delante del sensor a las distancias que se quieren distinguir y se apunta el valor de cada una. En el ejemplo, 200, 400 y 600: cuanto más alto, más cerca.
 
 **3. El programa.** Al de la medida se le añade otro, también con su bandera verde, que funciona a la vez y hace pitar el zumbador según el valor de *lecturaIR*:
 
-![Programa de EchidnaML: por siempre, si lecturaIR es menor que 200, apagar el zumbador; si no, si es menor que 400, encenderlo y apagarlo con esperas de 0,2 segundos; si no, si es menor que 600, con esperas de 0,1 segundos; y si no, con esperas de 0,05 segundos.](./programa-asistencia-estacionamiento.png)
+![Programa de EchidnaML: por siempre, si lecturaIR es menor que 200, apagar el zumbador; si no, si es menor que 400, encenderlo y apagarlo con esperas de 0,2 segundos; si no, si es menor que 600, con esperas de 0,1 segundos; y si no, con esperas de 0,05 segundos.](./programa-sensor-ir-parking-2.svg)
 
 - **Menos de 200** (zona segura, el obstáculo está lejos): el zumbador está apagado.
 - **De 200 a 400** (advertencia): pita y calla cada 0,2 s.

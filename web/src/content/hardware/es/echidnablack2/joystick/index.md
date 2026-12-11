@@ -38,7 +38,7 @@ Cada eje da una tensión proporcional a la posición de la palanca, que la placa
 
 En **EchidnaML**, el joystick se lee con este bloque, en el que se elige el eje, X o Y:
 
-![Bloque de EchidnaML «leer joystick x», con un desplegable para elegir el eje.](./bloque-joystick.png)
+![Bloque de EchidnaML «leer joystick x», con un desplegable para elegir el eje.](./bloque-joystick.svg)
 
 Los valores son:
 
@@ -56,7 +56,7 @@ El pulsador del joystick se lee con el bloque de los [pulsadores](/ecosistema/ec
 
 El joystick mueve un lápiz por la pantalla para dibujar. Primero hay que añadir la extensión **Lápiz** de Scratch y prepararlo al empezar: borrar el fondo, ir al punto (0, 0), fijar el color y el grosor del lápiz y bajarlo.
 
-![Programa de EchidnaML: al hacer clic en la bandera verde, borrar todo, ir a x 0 y 0, fijar color de lápiz, fijar tamaño de lápiz a 4 y bajar lápiz.](./programa-pintamos-inicio.png)
+![Programa de EchidnaML: al hacer clic en la bandera verde, borrar todo, ir a x 0 y 0, fijar color de lápiz, fijar tamaño de lápiz a 4 y bajar lápiz.](./programa-telesketch-objeto1-1.svg)
 
 Después, el programa comprueba sin parar hacia dónde se inclina el joystick y mueve el lápiz en esa dirección:
 
@@ -65,4 +65,4 @@ Después, el programa comprueba sin parar hacia dónde se inclina el joystick y 
 - eje Y mayor que 900: hacia arriba;
 - eje Y menor que 100: hacia abajo.
 
-![Programa de EchidnaML: por siempre, cuatro condiciones con leer joystick x e y que apuntan en la dirección correspondiente y mueven el lápiz.](./programa-pintamos.png)
+![Programa de EchidnaML: por siempre, cuatro condiciones con leer joystick x e y que apuntan en la dirección correspondiente y mueven el lápiz.](./programa-telesketch-objeto1-2.svg)

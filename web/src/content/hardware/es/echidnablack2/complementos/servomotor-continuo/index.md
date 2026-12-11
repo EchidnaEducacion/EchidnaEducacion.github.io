@@ -44,7 +44,7 @@ En **EchidnaML**, el servomotor de rotación continua se controla con este bloqu
 - el **sentido** de giro: horario o antihorario;
 - la **velocidad**, de 0 a 100 %. Con 0, el motor se para.
 
-![Bloque de EchidnaML «servo D4 sentido horario velocidad 0», con desplegables para elegir el pin y el sentido.](./bloque-servo-continuo.png)
+![Bloque de EchidnaML «servo D4 sentido horario velocidad 0», con desplegables para elegir el pin y el sentido.](./bloque-servo-continuo.svg)
 
 ## Ejemplos
 

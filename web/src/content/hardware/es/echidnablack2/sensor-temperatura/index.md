@@ -46,7 +46,7 @@ Por ejemplo, una lectura de 0,75 V corresponde a (0,75 − 0,5) × 100 = 25 °C.
 
 En **EchidnaML**, la temperatura se lee con este bloque, que ya aplica la fórmula y la da directamente en grados Celsius. Si marcas su casilla, verás el valor en pantalla:
 
-![Bloque de EchidnaML «leer temperatura».](./bloque-temperatura.png)
+![Bloque de EchidnaML «leer temperatura».](./bloque-temperatura.svg)
 
 ## Ejemplos
 
@@ -58,4 +58,4 @@ Al pulsar la tecla «t» del teclado, el echidna dice qué temperatura hace:
 
 El programa une el texto «Hola, ahora hace una temperatura de», el valor del sensor y «°C», y el personaje lo dice durante 2 segundos:
 
-![Programa de EchidnaML: al presionar la tecla t, decir unir «Hola, ahora hace una temperatura de» con leer temperatura y «°C» durante 2 segundos.](./programa-echidna-temperatura.png)
+![Programa de EchidnaML: al presionar la tecla t, decir unir «Hola, ahora hace una temperatura de» con leer temperatura y «°C» durante 2 segundos.](./programa-dice-temperatura.svg)

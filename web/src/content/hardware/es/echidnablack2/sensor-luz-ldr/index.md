@@ -36,7 +36,7 @@ La LDR tiene una resistencia alta (del orden del megaohmio) con poca luz y baja 
 
 En **EchidnaML**, el valor del sensor se lee con este bloque. Si marcas su casilla, verás el valor en pantalla:
 
-![Bloque de EchidnaML «leer sensor luz».](./bloque-sensor-luz.png)
+![Bloque de EchidnaML «leer sensor luz».](./bloque-sensor-luz.svg)
 
 Devuelve un valor **bajo con poca luz** y **alto con mucha luz**, entre 0 (sin luz) y 1023 (mucha luz). Por las tolerancias de los componentes, los valores pueden variar un poco de una placa a otra.
 
@@ -51,4 +51,4 @@ El LED verde se enciende solo cuando hay poca luz, como las farolas al anochecer
 
 El valor 200 es el **umbral** que decide cuándo se enciende o se apaga la luz; puedes cambiarlo según la luz de tu aula.
 
-![Programa de EchidnaML: por siempre, si leer sensor luz es menor que 200, encender LED verde; si no, apagar LED verde.](./programa-interruptor-crepuscular.png)
+![Programa de EchidnaML: por siempre, si leer sensor luz es menor que 200, encender LED verde; si no, apagar LED verde.](./programa-sensor-luz.svg)

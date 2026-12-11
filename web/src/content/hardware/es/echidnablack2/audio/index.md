@@ -59,7 +59,7 @@ El **potenciómetro** es una resistencia variable: al girar su eje cambia la res
 
 En **EchidnaML**, el zumbador se controla con este bloque, que lo enciende o lo apaga:
 
-![Bloque de EchidnaML «encender zumbador», con un desplegable para encender o apagar.](./bloque-zumbador.png)
+![Bloque de EchidnaML «encender zumbador», con un desplegable para encender o apagar.](./bloque-zumbador.svg)
 
 ## Ejemplos
 
@@ -70,4 +70,4 @@ Un pulsador hace de botón del timbre: el zumbador suena mientras se mantiene pu
 - si el pulsador SL está pulsado, enciende el zumbador;
 - si no, lo apaga.
 
-![Programa de EchidnaML: por siempre, si el botón SL está pulsado, encender zumbador; si no, apagar zumbador.](./programa-timbre.png)
+![Programa de EchidnaML: por siempre, si el botón SL está pulsado, encender zumbador; si no, apagar zumbador.](./programa-pulsador-sonido.svg)

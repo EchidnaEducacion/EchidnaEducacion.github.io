@@ -45,7 +45,7 @@ En **EchidnaML** hay dos bloques para los LED.
 
 Para **controlar los LED en digital** se usa este bloque:
 
-![Bloque de EchidnaML «encender LED rojo», con desplegables para la acción y el color.](./bloque-led.png)
+![Bloque de EchidnaML «encender LED rojo», con desplegables para la acción y el color.](./bloque-led.svg)
 
 Con sus dos desplegables elegimos:
 
@@ -56,7 +56,7 @@ Con sus dos desplegables elegimos:
 
 Para **controlar la intensidad luminosa del LED verde** (PWM) se usa este otro bloque:
 
-![Bloque de EchidnaML «LED verde 255».](./bloque-led-verde.png)
+![Bloque de EchidnaML «LED verde 255».](./bloque-led-verde-brillo.svg)
 
 El valor va de 0 (apagado) a 255 (máxima intensidad luminosa). En el hueco se puede escribir un número o encajar una variable, como en el ejemplo del fundido.
 
@@ -70,7 +70,7 @@ El programa enciende los LED uno detrás de otro, como un semáforo, y repite el
 2. El LED naranja se enciende durante 2 segundos y se apaga.
 3. El LED rojo se enciende durante 5 segundos y se apaga.
 
-![Programa de EchidnaML: por siempre, enciende el LED verde, espera 5 segundos y lo apaga; enciende el naranja, espera 2 segundos y lo apaga; enciende el rojo, espera 5 segundos y lo apaga.](./programa-semaforo.png)
+![Programa de EchidnaML: por siempre, enciende el LED verde, espera 5 segundos y lo apaga; enciende el naranja, espera 2 segundos y lo apaga; enciende el rojo, espera 5 segundos y lo apaga.](./programa-semaforo.svg)
 
 ### Fundido del LED verde
 
@@ -81,4 +81,4 @@ El LED verde se enciende y se apaga poco a poco, con un efecto de fundido (*fade
 
 Cada paso espera 0,01 segundos, así que el cambio se ve suave.
 
-![Programa de EchidnaML: pone brillo a 0 y, por siempre, repite 255 veces encender el LED verde con brillo y sumar 1, y después repite 255 veces sumar −1 y encender el LED verde con brillo, esperando 0,01 segundos en cada paso.](./programa-fundido.png)
+![Programa de EchidnaML: pone brillo a 0 y, por siempre, repite 255 veces encender el LED verde con brillo y sumar 1, y después repite 255 veces sumar −1 y encender el LED verde con brillo, esperando 0,01 segundos en cada paso.](./programa-fade.svg)

@@ -41,7 +41,7 @@ Se comunica con el microcontrolador por el bus **I2C**, a través de los pines A
 
 En **EchidnaML**, el acelerómetro se lee con este bloque, en el que se elige el eje, X, Y o Z:
 
-![Bloque de EchidnaML «leer acelerómetro x», con un desplegable para elegir el eje.](./bloque-acelerometro.png)
+![Bloque de EchidnaML «leer acelerómetro x», con un desplegable para elegir el eje.](./bloque-acelerometro.svg)
 
 Los valores son:
 

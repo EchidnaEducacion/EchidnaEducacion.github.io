@@ -42,7 +42,7 @@ Un servomotor consume bastante cuando se mueve. Para conectar **varios**, convie
 
 En **EchidnaML**, el servomotor se mueve con este bloque, en el que se elige el pin al que está conectado (**D4, D7, D8 o A2**) y el ángulo, de **0 a 180º**:
 
-![Bloque de EchidnaML «servo D4 al ángulo 90», con un desplegable para elegir el pin.](./bloque-servo.png)
+![Bloque de EchidnaML «servo D4 al ángulo 90», con un desplegable para elegir el pin.](./bloque-servo.svg)
 
 ## Ejemplos
 
@@ -50,7 +50,7 @@ En **EchidnaML**, el servomotor se mueve con este bloque, en el que se elige el 
 
 El eje X del [joystick](/ecosistema/echidnablack2/joystick/) mueve el servomotor, conectado a **D4**. La variable *angulo* guarda la posición del servo y empieza en 90º, en el centro.
 
-![Programa de EchidnaML: al hacer clic en la bandera verde, dar a angulo el valor 90 y, por siempre, dos condiciones con leer joystick x que suman -1 o 1 a angulo y mueven el servo D4 a ese ángulo, con una espera de 0,01 segundos.](./programa-servo-joystick.png)
+![Programa de EchidnaML: al hacer clic en la bandera verde, dar a angulo el valor 90 y, por siempre, dos condiciones con leer joystick x que suman -1 o 1 a angulo y mueven el servo D4 a ese ángulo, con una espera de 0,01 segundos.](./programa-servo-joystick.svg)
 
 El programa comprueba sin parar hacia dónde se inclina el joystick:
 

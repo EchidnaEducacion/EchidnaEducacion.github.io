@@ -43,7 +43,7 @@ Cada LED se conecta con una resistencia en serie que limita la corriente; en la 
 
 En **EchidnaML**, el color del LED RGB se controla con este bloque, en el que se da a cada LED un valor de 0 a 255:
 
-![Bloque de EchidnaML «LED R 255 G 255 B 255».](./bloque-led-rgb.png)
+![Bloque de EchidnaML «LED R 255 G 255 B 255».](./bloque-led-rgb.svg)
 
 Por ejemplo, para reproducir el naranja de Echidna se usan estos valores:
 
@@ -59,7 +59,7 @@ El LED RGB cambia de color según la temperatura que mide el [sensor de temperat
 - si no, y es menor que 30 °C (temperatura media), lo enciende en verde;
 - si no (más de 30 °C, calor), lo enciende en rojo.
 
-![Programa de EchidnaML: por siempre, si leer temperatura es menor que 20, LED R 0 G 0 B 255; si no, si es menor que 30, LED R 0 G 255 B 0; si no, LED R 255 G 0 B 0.](./programa-termometro-colores.png)
+![Programa de EchidnaML: por siempre, si leer temperatura es menor que 20, LED R 0 G 0 B 255; si no, si es menor que 30, LED R 0 G 255 B 0; si no, LED R 255 G 0 B 0.](./programa-termometro-rgb.svg)
 
 ### Recorremos los 16,7 millones de colores
 

@@ -56,7 +56,7 @@ El puente está en la cara inferior de la placa, entre las patas delanteras del 
 
 En **EchidnaML**, el micrófono se lee con este bloque. Si marcas su casilla, verás el valor en pantalla:
 
-![Bloque de EchidnaML «leer micrófono».](./bloque-microfono.png)
+![Bloque de EchidnaML «leer micrófono».](./bloque-microfono.svg)
 
 Devuelve valores **bajos con silencio o poco sonido** y **altos con sonidos intensos**, entre 0 (sin sonido) y 1023 (sonido muy intenso). Con el [puente de soldadura](#puente-de-soldadura) soldado, el silencio da unos 360 y el sonido hace variar la lectura por encima y por debajo de ese valor.
 
@@ -70,7 +70,7 @@ La placa funciona como un semáforo de ruido, que muestra con los LED la intensi
 - **nivel medio**: entre 20 y 50, se encienden el verde y el naranja;
 - **nivel alto**: por encima de 50, se encienden los tres.
 
-![Programa de EchidnaML: por siempre, si leer micrófono es menor que 20, enciende el LED verde y apaga el naranja y el rojo; si no, si es menor que 50, enciende el verde y el naranja y apaga el rojo; si no, enciende los tres.](./programa-vumetro.png)
+![Programa de EchidnaML: por siempre, si leer micrófono es menor que 20, enciende el LED verde y apaga el naranja y el rojo; si no, si es menor que 50, enciende el verde y el naranja y apaga el rojo; si no, enciende los tres.](./programa-vumetro.svg)
 
 Al probarlo, seguramente verás que los LED parpadean sin parar: es por la variabilidad de la señal del micrófono. El siguiente ejemplo lo soluciona.
 

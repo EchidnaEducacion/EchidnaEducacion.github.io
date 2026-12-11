@@ -56,7 +56,7 @@ Cada entrada MkMk forma parte de un divisor de tensión con una resistencia muy 
 
 En **EchidnaML** hay un bloque para las entradas MkMk, en el que se elige la entrada:
 
-![Bloque de EchidnaML «leer MK MK A0», con un desplegable para elegir la entrada.](./bloque-leer-mkmk.png)
+![Bloque de EchidnaML «leer MK MK A0», con un desplegable para elegir la entrada.](./bloque-mkmk.svg)
 
 Devuelve **verdadero** o **falso** según el circuito esté cerrado o abierto:
 
@@ -71,10 +71,10 @@ Ese **umbral** de 350 se puede cambiar leyendo la entrada con el bloque **leer e
 
 Cada vez que se toca la entrada A0 suena una nota de piano: la nota 60 durante 0,25 tiempos. El programa usa la extensión **Música** de Scratch, con el instrumento piano.
 
-![Programa de EchidnaML: fijar instrumento a piano; por siempre, si leer MK MK A0, tocar nota 60 durante 0,25 tiempos.](./programa-piano.png)
+![Programa de EchidnaML: fijar instrumento a piano; por siempre, si leer MK MK A0, tocar nota 60 durante 0,25 tiempos.](./programa-mkmk-piano-1.svg)
 
 ### Ajustar la sensibilidad
 
 Con el bloque **leer entrada analógica** se elige el umbral. En este caso, la nota suena cuando la lectura de la entrada A1 pasa de 150, así que detecta contactos más débiles que con el umbral de 350.
 
-![Programa de EchidnaML: fijar instrumento a piano; por siempre, si leer entrada analógica A1 es mayor que 150, tocar nota 62 durante 0,25 tiempos.](./programa-ajustar-sensibilidad.png)
+![Programa de EchidnaML: fijar instrumento a piano; por siempre, si leer entrada analógica A1 es mayor que 150, tocar nota 62 durante 0,25 tiempos.](./programa-mkmk-piano-2.svg)

@@ -44,7 +44,7 @@ En Echidna creemos que una de las mejores formas de aprender es a partir de ejem
 
 El «Hola, mundo» de la robótica es un LED que parpadea:
 
-![Programa de EchidnaBlocks: al hacer clic en la bandera verde, por siempre, encender LED rojo, esperar 1 segundo, apagar LED rojo y esperar 1 segundo.](./empezar-echidnablocks/programa-hola-mundo.png)
+![Programa de EchidnaBlocks: al hacer clic en la bandera verde, por siempre, encender LED rojo, esperar 1 segundo, apagar LED rojo y esperar 1 segundo.](./empezar-echidnablocks/programa-hola-mundo.svg)
 
 El programa empieza con el bloque **al hacer clic en** (la bandera verde): todo lo que va debajo se ejecuta al pulsar la bandera verde. El bloque **por siempre** repite sin parar, de arriba abajo, estos pasos:
 

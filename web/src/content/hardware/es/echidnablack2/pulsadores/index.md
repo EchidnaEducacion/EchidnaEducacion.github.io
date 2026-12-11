@@ -35,7 +35,7 @@ Cada pulsador está conectado con una resistencia a tierra, formando un circuito
 
 En **EchidnaML**, para leer un pulsador se usa este bloque, que permite elegir el pulsador, SR o SL:
 
-![Bloque de EchidnaML «¿botón SL pulsado?», con un desplegable para elegir el pulsador.](./bloque-pulsador.png)
+![Bloque de EchidnaML «¿botón SL pulsado?», con un desplegable para elegir el pulsador.](./bloque-pulsador.svg)
 
 Devuelve **verdadero** (1) si el pulsador está pulsado y **falso** (0) si no lo está.
 
@@ -48,7 +48,7 @@ El pulsador derecho (SR) enciende el LED rojo y el izquierdo (SL) lo apaga. El p
 - si SR está pulsado, enciende el LED rojo;
 - si no, comprueba si SL está pulsado y, en ese caso, apaga el LED rojo.
 
-![Programa de EchidnaML: por siempre, si el botón SR está pulsado, encender LED rojo; si no, si el botón SL está pulsado, apagar LED rojo.](./programa-dos-pulsadores.png)
+![Programa de EchidnaML: por siempre, si el botón SR está pulsado, encender LED rojo; si no, si el botón SL está pulsado, apagar LED rojo.](./programa-encender-apagar-led.svg)
 
 ### Pulsador con memoria
 
@@ -61,4 +61,4 @@ Cada vez que se pulsa el botón, el programa consulta `estadoLED`:
 
 Para que el cambio ocurra una sola vez por pulsación, aunque se mantenga el botón pulsado, el programa espera a que se suelte con el bloque **esperar hasta que** no esté pulsado. Así se evitan los rebotes y la variable cambia una sola vez cada vez que se pulsa.
 
-![Programa de EchidnaML: dar a estadoLED el valor 0; por siempre, si el botón SL está pulsado, si estadoLED es 0 encender LED rojo y dar a estadoLED el valor 1, si no apagar LED rojo y dar a estadoLED el valor 0; después, esperar hasta que el botón SL no esté pulsado.](./programa-pulsador-memoria.png)
+![Programa de EchidnaML: dar a estadoLED el valor 0; por siempre, si el botón SL está pulsado, si estadoLED es 0 encender LED rojo y dar a estadoLED el valor 1, si no apagar LED rojo y dar a estadoLED el valor 0; después, esperar hasta que el botón SL no esté pulsado.](./programa-pulsador-memoria.svg)
