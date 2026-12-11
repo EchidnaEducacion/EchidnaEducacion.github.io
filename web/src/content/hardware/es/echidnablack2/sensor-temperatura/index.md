@@ -56,6 +56,6 @@ Al pulsar la tecla «t» del teclado, el echidna dice qué temperatura hace:
 
 ![El personaje del echidna en la pantalla con el bocadillo «Hola, hace una temperatura de 16,61 °C».](./resultado-echidna-temperatura.png)
 
-El programa une el texto «Hola, ahora hace una temperatura de», el valor del sensor y «°C», y el personaje lo dice durante 2 segundos:
+El programa une el texto «Hola, hace una temperatura de», el valor del sensor y «°C», y el personaje lo dice durante 2 segundos:
 
-![Programa de EchidnaML: al presionar la tecla t, decir unir «Hola, ahora hace una temperatura de» con leer temperatura y «°C» durante 2 segundos.](./programa-dice-temperatura.svg)
+![Programa de EchidnaML: al presionar la tecla t, decir unir «Hola, hace una temperatura de» con leer temperatura y «°C» durante 2 segundos.](./programa-dice-temperatura.svg)
