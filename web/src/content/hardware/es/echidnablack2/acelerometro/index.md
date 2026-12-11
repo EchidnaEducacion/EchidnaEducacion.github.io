@@ -63,6 +63,8 @@ La primera mueve el personaje según la inclinación:
 - eje Y menor que −0,5 (inclinada hacia atrás): se mueve hacia abajo;
 - eje Y mayor que 0,5 (inclinada hacia delante): se mueve hacia arriba.
 
+![Primera parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, cuatro condiciones con leer acelerómetro x e y que suman o restan 10 a x o a y y pasan al siguiente disfraz.](./programa-movemos-el-echidna-1.svg)
+
 La segunda lo hace saltar: si el eje Z pasa de 1,5 al levantar la placa bruscamente, el personaje sube y vuelve a bajar.
 
-![Programa de EchidnaML con dos partes: una que, según leer acelerómetro x e y, suma o resta a x e y y cambia de disfraz; y otra que, si leer acelerómetro z es mayor que 1,5, sube y baja el personaje.](./programa-movemos-echidna.png)
+![Segunda parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, si leer acelerómetro z es mayor que 1,5, siguiente disfraz, repetir 10 veces sumar 5 a y, repetir 10 veces sumar −5 a y y siguiente disfraz.](./programa-movemos-el-echidna-2.svg)

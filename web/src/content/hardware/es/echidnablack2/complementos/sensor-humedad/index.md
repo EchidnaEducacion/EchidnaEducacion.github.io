@@ -37,7 +37,7 @@ Para usar A2, el selector de modo tiene que estar en modo sensores, porque en mo
 
 En **EchidnaML** no hay un bloque propio para este sensor: se lee con el bloque genérico **leer entrada analógica**, eligiendo la entrada **A2**. Da un valor de 0 a 1023.
 
-![Bloque de EchidnaML «leer entrada analógica A2», con un desplegable para elegir la entrada.](./bloque-leer-entrada-analogica.png)
+![Bloque de EchidnaML «leer entrada analógica A2», con un desplegable para elegir la entrada.](./bloque-entrada-analogica-a2.svg)
 
 ## Ejemplos
 
@@ -45,12 +45,14 @@ En **EchidnaML** no hay un bloque propio para este sensor: se lee con el bloque 
 
 Los [LEDs](/ecosistema/echidnablack2/leds/) de la placa indican si la planta tiene agua suficiente: el **verde** si la humedad es adecuada y el **rojo** si hay que regarla.
 
-![Programa de EchidnaML con dos partes. A la izquierda, por siempre: dar a humedad el valor de leer entrada analógica A2 y esperar 0,1 segundos. A la derecha, por siempre: si humedad es mayor que 600, encender el LED verde y apagar el rojo; si no, apagar el verde y encender el rojo.](./programa-monitorizacion-riego.png)
+![Primera parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, dar a humedad el valor de leer entrada analógica A2 y esperar 0,1 segundos.](./programa-humedad-monitorizacion-1.svg)
+
+![Segunda parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, si humedad es mayor que 600, encender el LED verde y apagar el rojo; si no, apagar el verde y encender el rojo.](./programa-humedad-monitorizacion-2.svg)
 
 El programa tiene dos partes que funcionan a la vez, cada una con su bandera verde:
 
-- La de la **izquierda** lee el sensor cada 0,1 s y guarda el valor en la variable *humedad*.
-- La de la **derecha** lo compara con el **umbral**, 600 en el ejemplo:
+- La **primera** lee el sensor cada 0,1 s y guarda el valor en la variable *humedad*.
+- La **segunda** lo compara con el **umbral**, 600 en el ejemplo:
   - si la humedad es **mayor que 600**, la tierra está bien: enciende el LED verde y apaga el rojo;
   - si no, hay que regar: apaga el verde y enciende el rojo.
 

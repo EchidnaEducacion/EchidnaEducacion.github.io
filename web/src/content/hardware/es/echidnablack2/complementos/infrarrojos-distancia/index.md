@@ -48,7 +48,7 @@ Para usar A2, el selector de modo tiene que estar en modo sensores, porque en mo
 
 En **EchidnaML** no hay un bloque propio para este sensor: se lee con el bloque genérico **leer entrada analógica**, eligiendo la entrada **A2**. Da un valor de 0 a 1023.
 
-![Bloque de EchidnaML «leer entrada analógica A2», con un desplegable para elegir la entrada.](./bloque-leer-entrada-analogica.png)
+![Bloque de EchidnaML «leer entrada analógica A2», con un desplegable para elegir la entrada.](./bloque-entrada-analogica-a2.svg)
 
 ## Ejemplos
 

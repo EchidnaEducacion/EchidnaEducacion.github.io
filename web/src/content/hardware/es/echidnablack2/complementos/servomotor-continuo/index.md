@@ -52,12 +52,14 @@ En **EchidnaML**, el servomotor de rotación continua se controla con este bloqu
 
 Los [pulsadores](/ecosistema/echidnablack2/pulsadores/) eligen hacia dónde gira el servomotor, conectado a **D4**: con **SR** gira en sentido horario, con **SL** en sentido antihorario y, si no se pulsa ninguno, se para.
 
-![Programa de EchidnaML con dos partes. A la izquierda, por siempre: si el botón SR está pulsado, velocidad 100 y sentido horario; si no, si SL está pulsado, velocidad 100 y sentido antihorario; si no, velocidad 0. A la derecha, por siempre: servo D4 con las variables sentido y velocidad, y esperar 0,1 segundos.](./programa-servo-continuo-pulsadores.png)
+![Primera parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, si el botón SR está pulsado, dar a velocidad el valor 100 y a sentido el valor horario; si no, si SL está pulsado, velocidad 100 y sentido antihorario; si no, velocidad 0.](./programa-servo-continuo-1.svg)
+
+![Segunda parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, servo D4 con las variables sentido y velocidad, y esperar 0,1 segundos.](./programa-servo-continuo-2.svg)
 
 El programa tiene dos partes que funcionan a la vez, cada una con su bandera verde, y se comunican con dos variables: **velocidad** (100 para girar, 0 para parar) y **sentido** (horario o antihorario).
 
-- La parte de la **izquierda** lee los pulsadores y decide qué hacer:
+- La **primera** parte lee los pulsadores y decide qué hacer:
   - si SR está pulsado, sentido horario y velocidad 100;
   - si no, y SL está pulsado, sentido antihorario y velocidad 100;
   - si no se pulsa ninguno, velocidad 0.
-- La parte de la **derecha** mueve el servomotor con el sentido y la velocidad de las variables. La espera de 0,1 s evita mandarle órdenes sin parar, lo que podría hacer que funcionara de forma inestable.
+- La **segunda** mueve el servomotor con el sentido y la velocidad de las variables. La espera de 0,1 s evita mandarle órdenes sin parar, lo que podría hacer que funcionara de forma inestable.

@@ -47,7 +47,7 @@ En **EchidnaML**, el color del LED RGB se controla con este bloque, en el que se
 
 Por ejemplo, para reproducir el naranja de Echidna se usan estos valores:
 
-![Bloque de EchidnaML «LED R 254 G 109 B 4», que da el naranja de Echidna.](./bloque-led-rgb-naranja.png)
+![Bloque de EchidnaML «LED R 254 G 109 B 4», que da el naranja de Echidna.](./bloque-led-rgb-naranja.svg)
 
 ## Ejemplos
 
@@ -70,4 +70,6 @@ El programa recorre todas las combinaciones de color. Tiene dos partes que funci
 
 Así el LED va mostrando, uno tras otro, los más de 16,7 millones de colores.
 
-![Programa de EchidnaML en dos partes: una pone R, G y B a 0 y, con tres bucles repetir 255 anidados, va sumando 1 a cada variable y vuelve a poner a 0 las interiores; la otra repite sin parar LED R, G, B con esas variables.](./programa-todos-los-colores.png)
+![Primera parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, pone R, G y B a 0 y, con tres bucles repetir 255 anidados, va sumando 1 a cada variable y vuelve a poner a 0 las interiores.](./programa-rgb-anidado-1.svg)
+
+![Segunda parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, LED R, G, B con las variables R, G y B.](./programa-rgb-anidado-2.svg)

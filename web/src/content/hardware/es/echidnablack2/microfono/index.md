@@ -86,4 +86,10 @@ Para calcularla, el programa usa tres variables:
 
 Cada diez lecturas, divide la suma entre el número de lecturas para obtener la media y vuelve a poner a 0 la suma y el contador. El vúmetro usa `mediaSonido` en lugar de la lectura directa, así que los LED cambian de forma más estable.
 
-![Programa de EchidnaML en dos partes: una acumula las lecturas del micrófono en suma y, cada diez, calcula mediaSonido y reinicia suma y numeroDatos; la otra enciende los LED según mediaSonido, con los umbrales 20 y 50.](./programa-vumetro-media.png)
+El programa tiene dos partes que funcionan a la vez, cada una con su bandera verde. La primera calcula la media:
+
+![Primera parte del programa de EchidnaML: al hacer clic en la bandera verde, dar a mediaSonido, suma y numeroDatos el valor 0; por siempre, dar a suma el valor suma más leer micrófono, sumar 1 a numeroDatos y, si numeroDatos es mayor que 9, dar a mediaSonido el valor suma entre numeroDatos y volver a poner a 0 suma y numeroDatos.](./programa-vumetro-media-sonido-2.svg)
+
+La segunda es el vúmetro, con `mediaSonido`:
+
+![Segunda parte del programa de EchidnaML: al hacer clic en la bandera verde, por siempre, si mediaSonido es menor que 20, enciende el LED verde y apaga el naranja y el rojo; si no, si es menor que 50, enciende el verde y el naranja y apaga el rojo; si no, enciende los tres.](./programa-vumetro-media-sonido-1.svg)
