@@ -25,18 +25,18 @@ cards:
     text: El zumbador suena mientras se mantiene pulsado un botón.
     href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/04-timbre.html
     image: ./diapositivas/portada-timbre.png
-  - title: 2.5 Interruptor crepuscular
-    text: El LED se enciende solo cuando el sensor de luz detecta poca luz.
-    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/05-interruptor-crepuscular.html
-    image: ./diapositivas/portada-interruptor-crepuscular.png
-  - title: 2.6 Piano de frutas
-    text: Una fruta conectada en modo MkMk se convierte en una tecla de piano.
-    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/06-piano-de-frutas.html
-    image: ./diapositivas/portada-piano-de-frutas.png
-  - title: 2.7 El echidna dice la temperatura
+  - title: 2.5 El echidna dice la temperatura
     text: Al pulsar una tecla, el echidna dice en un bocadillo la temperatura que mide la placa.
-    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/07-echidna-dice-temperatura.html
+    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/05-echidna-dice-temperatura.html
     image: ./diapositivas/portada-echidna-dice-temperatura.png
+  - title: 2.6 Interruptor crepuscular
+    text: El LED se enciende solo cuando el sensor de luz detecta poca luz.
+    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/06-interruptor-crepuscular.html
+    image: ./diapositivas/portada-interruptor-crepuscular.png
+  - title: 2.7 Piano de frutas
+    text: Una fruta conectada en modo MkMk se convierte en una tecla de piano.
+    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/07-piano-de-frutas.html
+    image: ./diapositivas/portada-piano-de-frutas.png
   - title: 2.8 Termómetro de colores
     text: El LED RGB se enciende en azul, verde o rojo según la temperatura.
     href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/08-termometro-de-colores.html
