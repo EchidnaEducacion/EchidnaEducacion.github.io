@@ -37,10 +37,10 @@ cards:
     text: Una fruta conectada en modo MkMk se convierte en una tecla de piano.
     href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/07-piano-de-frutas.html
     image: ./diapositivas/portada-piano-de-frutas.png
-  - title: 2.8 Termómetro de colores
-    text: El LED RGB se enciende en azul, verde o rojo según la temperatura.
-    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/08-termometro-de-colores.html
-    image: ./diapositivas/portada-termometro-de-colores.png
+  - title: 2.8 Lámpara de ambiente
+    text: El LED RGB cambia de color poco a poco, mezclando rojo, verde y azul, como las tiras LED de las habitaciones.
+    href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/08-lampara-de-ambiente.html
+    image: ./diapositivas/portada-lampara-de-ambiente.png
   - title: 2.9 Vúmetro
     text: Los tres LED muestran cuánto ruido capta el micrófono, como un semáforo de ruido.
     href: https://echidna.es/GuiaInicioEchidnaML/diapositivas/02-echidnablocks/09-vumetro.html
