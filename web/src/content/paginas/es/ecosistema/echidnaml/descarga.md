@@ -1,6 +1,6 @@
 ---
 title: Descarga
-description: Descarga EchidnaML para GNU/Linux, Windows o macOS e instálalo paso a paso. Versión actual, 1.6.2.
+description: Descarga EchidnaML para GNU/Linux, Windows o macOS e instálalo paso a paso. Versión actual, 1.6.3.
 template: pagina
 order: 1
 image: ./descarga/sistemas-operativos.svg
@@ -9,7 +9,7 @@ toc: true
 
 EchidnaML es un programa de escritorio, así que el primer paso es descargarlo e instalarlo en el ordenador. Aquí tienes las versiones para GNU/Linux, Windows y macOS, con las instrucciones de cada una.
 
-**Versión actual: 1.6.2** (3 de octubre de 2026). Las anteriores están en el [repositorio de versiones de EchidnaML](https://github.com/EchidnaEducacion/echidnaml-releases/releases).
+**Versión actual: 1.6.3** (19 de diciembre de 2026). Las anteriores están en el [repositorio de versiones de EchidnaML](https://github.com/EchidnaEducacion/echidnaml-releases/releases).
 
 ## GNU/Linux
 
@@ -17,9 +17,9 @@ EchidnaML funciona en distribuciones GNU/Linux de 64 bits basadas en Debian, com
 
 ### Descargas
 
-- [echidnaml_1.6.2_amd64.deb](https://github.com/EchidnaEducacion/echidnaml-releases/releases/download/v1.6.2/echidnaml_1.6.2_amd64.deb) (294 MB): para Ubuntu 20.04 y 22.04, MAX y Linux Mint.
-- [echidnaml_1.6.2-ubuntu-24.04_amd64.deb](https://github.com/EchidnaEducacion/echidnaml-releases/releases/download/v1.6.2/echidnaml_1.6.2-ubuntu-24.04_amd64.deb) (294 MB): para Ubuntu 24.04.
-- [EchidnaML-1.6.2.AppImage](https://github.com/EchidnaEducacion/echidnaml-releases/releases/download/v1.6.2/EchidnaML-1.6.2.AppImage) (328 MB): para otras distribuciones o si prefieres una versión portátil, que no se instala.
+- [echidnaml_1.6.3_amd64.deb](https://github.com/EchidnaEducacion/echidnaml/releases/download/v1.6.3/echidnaml_1.6.3_amd64.deb) (294 MB): para Ubuntu 20.04 y 22.04, MAX y Linux Mint.
+- [echidnaml_1.6.3-ubuntu-24.04_amd64.deb](https://github.com/EchidnaEducacion/echidnaml/releases/download/v1.6.3/echidnaml_1.6.3-ubuntu-24.04_amd64.deb) (294 MB): para Ubuntu 24.04.
+- [EchidnaML-1.6.3.AppImage](https://github.com/EchidnaEducacion/echidnaml/releases/download/v1.6.3/EchidnaML-1.6.3.AppImage) (328 MB): para otras distribuciones o si prefieres una versión portátil, que no se instala.
 
 ### Instalar el paquete .deb
 
@@ -28,7 +28,7 @@ Con el ratón: haz doble clic sobre el archivo descargado, pulsa «Instalar» y 
 Con la terminal: abre una terminal en la carpeta donde está el archivo e instálalo así (con el nombre del archivo que hayas descargado):
 
 ```sh
-sudo apt install ./echidnaml_1.6.2_amd64.deb
+sudo apt install ./echidnaml_1.6.3_amd64.deb
 ```
 
 ### Usar la versión AppImage
@@ -40,7 +40,7 @@ Con el ratón: haz clic derecho sobre el archivo, elige «Propiedades», ve a la
 Con la terminal: abre una terminal en la carpeta donde está el archivo y escribe:
 
 ```sh
-chmod +x EchidnaML-1.6.2.AppImage
+chmod +x EchidnaML-1.6.3.AppImage
 ```
 
 ### Dar permiso para usar la placa
@@ -59,7 +59,7 @@ EchidnaML funciona en Windows 10 y Windows 11 de 64 bits.
 
 ### Descarga
 
-- [EchidnaML.1.6.2.msi](https://github.com/EchidnaEducacion/echidnaml-releases/releases/download/v1.6.2/EchidnaML.1.6.2.msi) (311 MB)
+- [EchidnaML.1.6.3.msi](https://github.com/EchidnaEducacion/echidnaml/releases/download/v1.6.3/EchidnaML.1.6.3.msi) (311 MB)
 
 ### Instalación
 
@@ -78,8 +78,8 @@ EchidnaML funciona en macOS 14 o posterior. Hay un instalador para cada tipo de 
 
 ### Descargas
 
-- [EchidnaML-1.6.2-arm64.dmg](https://github.com/EchidnaEducacion/echidnaml-releases/releases/download/v1.6.2/EchidnaML-1.6.2-arm64.dmg) (320 MB): para procesadores Apple Silicon.
-- [EchidnaML-1.6.2-x64.dmg](https://github.com/EchidnaEducacion/echidnaml-releases/releases/download/v1.6.2-1/EchidnaML-1.6.2-x64.dmg) (326 MB): para procesadores Intel.
+- [EchidnaML-1.6.3-arm64.dmg](https://github.com/EchidnaEducacion/echidnaml/releases/download/v1.6.3/EchidnaML-1.6.3-arm64.dmg) (321 MB): para procesadores Apple Silicon.
+- [EchidnaML-1.6.3-x64.dmg](https://github.com/EchidnaEducacion/echidnaml/releases/download/v1.6.3/EchidnaML-1.6.3-x64.dmg) (326 MB): para procesadores Intel.
 
 ### Instalación
 
