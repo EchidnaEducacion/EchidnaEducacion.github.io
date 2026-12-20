@@ -27,7 +27,7 @@ La EchidnaBlack2 tiene 8 entradas conductivas tipo **Makey Makey** (MkMk). Con e
 
 Las entradas MkMk detectan la **conductividad eléctrica** de una gran variedad de materiales. Se detecta un contacto cuando el circuito se cierra al tocar a la vez el objeto conectado a una entrada y el **común**: el conector MkMk de la placa o la superficie del símbolo de Echidna, que también hace de común.
 
-Para usarlas, se conecta un cable a la entrada y otro al común. La placa tiene 8 entradas MkMk, en el borde inferior: A0, A1, A2, A3, A6, A7, D2 y D3.
+Para usarlas, se conecta un cable a la entrada y, al común, otro cable o directamente la mano, tocando el símbolo de Echidna. La placa tiene 8 entradas MkMk, en el borde inferior: A0, A1, A2, A3, A6, A7, D2 y D3.
 
 ![Borde inferior de la EchidnaBlack2 con los conectores A0, A1, A2, A3, A6, A7, D2 y D3, y a la derecha el conector común MkMk I/O.](./entradas-mkmk.jpg)
 
