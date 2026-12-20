@@ -2,7 +2,7 @@
 title: Empezar con EchidnaBlocks
 description: El entorno de EchidnaBlocks, cómo se comunica con la placa, el menú Archivo con los ejemplos y un primer programa, el «Hola, mundo».
 template: pagina
-order: 3
+order: 4
 image: ./empezar-echidnablocks/icono-echidnablocks.png
 toc: true
 cards:

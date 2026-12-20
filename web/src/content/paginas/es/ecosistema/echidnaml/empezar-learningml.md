@@ -2,7 +2,7 @@
 title: Empezar con LearningML
 description: Qué es LearningML, su entorno, las fases para crear un modelo de inteligencia artificial y cómo usarlo después en EchidnaBlocks.
 template: pagina
-order: 4
+order: 5
 image: ./empezar-learningml/icono-learningml.png
 toc: true
 cards:
