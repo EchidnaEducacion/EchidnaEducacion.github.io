@@ -70,7 +70,7 @@ Algunas normas: escribe en castellano, haz una propuesta por cada cambio y ten e
 | Repositorio | Qué contiene |
 |---|---|
 | [echidnaml](https://github.com/EchidnaEducacion/echidnaml) | El entorno de programación EchidnaML |
-| [echidnaml-releases](https://github.com/EchidnaEducacion/echidnaml-releases) | Las versiones publicadas de EchidnaML, para descargar |
+| [echidnaml-releases](https://github.com/EchidnaEducacion/echidnaml-releases) | Las versiones anteriores de EchidnaML (hasta la 1.6.2) |
 | [echidna-scratch-gui](https://github.com/EchidnaEducacion/echidna-scratch-gui), [echidna-scratch-vm](https://github.com/EchidnaEducacion/echidna-scratch-vm) y [echidna-scratch-l10n](https://github.com/EchidnaEducacion/echidna-scratch-l10n) | La interfaz, el motor y las traducciones de Scratch adaptados para EchidnaML |
 | [echidna-lml-editor](https://github.com/EchidnaEducacion/echidna-lml-editor) | El editor de LearningML que integra EchidnaML |
 
