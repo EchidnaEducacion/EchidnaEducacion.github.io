@@ -16,6 +16,8 @@ cards:
 
 Una vez [descargado e instalado EchidnaML](/ecosistema/echidnaml/descarga/), ya puedes empezar a programar la placa. Es muy sencillo: la placa lleva los sensores y actuadores integrados y el programa la detecta automáticamente.
 
+Estos pasos son para la versión de escritorio. En la [versión online](/ecosistema/echidnaml/version-online/#conectar-la-placa), la placa se elige en el navegador.
+
 ## Puesta en marcha
 
 ![Los tres pasos: conectar la EchidnaBlack al ordenador, abrir EchidnaML y empezar a programar.](./conectar-placa/diagrama-puesta-en-marcha.png)

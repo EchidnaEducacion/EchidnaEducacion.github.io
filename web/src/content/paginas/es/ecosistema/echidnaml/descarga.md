@@ -7,7 +7,9 @@ image: ./descarga/sistemas-operativos.svg
 toc: true
 ---
 
-EchidnaML es un programa de escritorio, así que el primer paso es descargarlo e instalarlo en el ordenador. Aquí tienes las versiones para GNU/Linux, Windows y macOS, con las instrucciones de cada una.
+Para usar la versión de escritorio de EchidnaML, el primer paso es descargarla e instalarla en el ordenador. Aquí la tienes para GNU/Linux, Windows y macOS, con las instrucciones de cada sistema.
+
+Si prefieres probarlo sin instalar nada, también hay una [versión online](/ecosistema/echidnaml/version-online/), en beta, que funciona en el navegador.
 
 **Versión actual: 1.6.3** (19 de diciembre de 2026). Las anteriores están en el [repositorio de versiones de EchidnaML](https://github.com/EchidnaEducacion/echidnaml-releases/releases).
 

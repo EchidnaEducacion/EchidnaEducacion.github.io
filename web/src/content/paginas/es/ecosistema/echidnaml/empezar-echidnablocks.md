@@ -32,7 +32,7 @@ En la placa funciona para ello el programa StandardFirmata, que viene cargado de
 En el menú **Archivo** encontrarás:
 
 - **Nuevo**: para empezar un proyecto.
-- **Guardar en tu ordenador**: como EchidnaBlocks es un programa de escritorio, los proyectos se guardan en una carpeta de tu ordenador.
+- **Guardar en tu ordenador**: guarda el proyecto en una carpeta de tu ordenador.
 - **Cargar desde tu ordenador**: para abrir un proyecto guardado.
 - **Ejemplos**: programas listos para probar, estudiar y modificar.
 
