@@ -38,7 +38,7 @@ La placa no se detecta sola la primera vez: hay que elegirla.
 
 Si aparece «sin Firmata», la placa no tiene cargado el programa que necesita. La versión online no puede cargarlo: sigue los pasos de [Instalar StandardFirmata](/ecosistema/echidnaml/instalar-standardfirmata/).
 
-En un **Chromebook** del centro, puede que quien lo administra tenga que permitir el acceso a los puertos USB. Aún no lo hemos probado con la placa.
+En un **Chromebook** también funciona: lo hemos probado con la placa. Si es del centro, puede que quien lo administra tenga que permitir el acceso a los puertos USB.
 
 ## Guardar tu trabajo
 
