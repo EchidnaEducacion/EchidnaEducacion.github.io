@@ -1,7 +1,7 @@
 ---
 title: Postal navideña con MkMk
 description: Postal con botones de cinta de cobre que viste a un gato virtual con disfraces navideños, gracias al modo MkMk de la EchidnaBlack2. Sin programar.
-date: 2026-12-20
+date: 2026-12-21
 author: jorge-lobo
 categories: [manualidades]
 tags: ["EchidnaBlack2", "EchidnaML", "Makey Makey", "STEAM"]
