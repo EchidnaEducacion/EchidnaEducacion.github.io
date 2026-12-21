@@ -48,7 +48,7 @@ Aunque no haga falta programar, merece la pena asomarse al código. Cada parte d
 
 Como posibilidades de ampliación, os proponemos dibujar un gorro o un disfraz nuevo con el editor de EchidnaML, cambiar el paisaje o investigar cómo está programada la nieve, que utiliza clones. Y, como los botones están en inglés, es también una buena oportunidad para repasar el vocabulario.
 
-Aquí tenéis la [plantilla de la postal](/2026/12/postal-navidena-con-mkmk/postal-navidad.pdf) (PDF), que se imprime en A4 al 100 %, y el [archivo .sb3](/2026/12/postal-navidena-con-mkmk/gato-navidad.sb3) con el proyecto. Los dos están también en el [repositorio de Jorge Lobo](https://github.com/lobotic/Proyectitos/tree/master/Echidna/gato-navidad). Si queréis ver cómo funciona, en [este vídeo](https://www.youtube.com/watch?v=e7-jVzoQbsg) tenéis la versión de Halloween, que se monta exactamente igual.
+Aquí tenéis la [plantilla de la postal](/2026/12/postal-navidena-con-mkmk/postal-navidad.pdf) (PDF), que se imprime en A4 al 100 %, y el [archivo .sb3](/2026/12/postal-navidena-con-mkmk/gato-navidad.sb3) con el proyecto. Si queréis ver cómo funciona, en [este vídeo](https://www.youtube.com/watch?v=e7-jVzoQbsg) tenéis la versión de Halloween, que se monta exactamente igual.
 
 Este proyecto es una obra derivada de [Halloween Cat Dress Up](https://scratch.mit.edu/projects/245744567), de ipzy, y se comparte con su misma licencia, CC BY-SA. ¡Muchas gracias por este gatito tan simpático!
 
