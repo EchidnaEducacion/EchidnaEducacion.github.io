@@ -7,7 +7,6 @@ categories: [manualidades]
 tags: ["EchidnaBlack2", "EchidnaML", "Makey Makey", "STEAM"]
 image: ./portada.png
 imageAlt: Tres gatos en un paisaje nevado disfrazados de pingüino, de Papá Noel y de árbol de Navidad
-draft: true
 ---
 
 Se acercan las vacaciones y os traemos una actividad perfecta para estos días. Quizá recordéis [nuestra postal de Halloween](/2025/10/happy-halloween-disfraza-tu-gato/), con la que disfrazábamos a un gatito virtual tocando unos botones hechos con cinta de cobre. Pues bien, el gatito ha guardado el sombrero de bruja en el armario y se ha preparado para la Navidad.
