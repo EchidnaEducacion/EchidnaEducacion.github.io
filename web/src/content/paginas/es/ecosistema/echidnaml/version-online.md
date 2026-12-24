@@ -18,9 +18,9 @@ toc: true
 ## Qué necesitas
 
 - **Un ordenador con Chrome o Chromium**. Son los navegadores con los que se puede conectar la placa. Si el botón «Selecciona un puerto» sale desactivado, tu navegador no lo permite.
-- **Una buena conexión la primera vez**. Al entrar, el navegador descarga el programa completo, **unos 200 MB**, y lo guarda para las siguientes veces. Cuando sale una versión nueva, lo vuelve a descargar.
+- **Conexión a internet**. La primera vez, el navegador descarga **unos 11 MB**. El resto, como los disfraces, los sonidos o la ayuda, se descarga al usarlo y queda guardado para las siguientes veces. Cuando sale una versión nueva, solo se descarga lo que ha cambiado.
 
-**Atención**: si vas a usarlo en el aula, ten en cuenta que cada ordenador hace su propia descarga: con 25 ordenadores son unos 5 GB. Es mejor abrirlo en cada uno antes de la clase.
+**Atención**: sin conexión se abren EchidnaBlocks y LearningML, pero solo funciona lo que ya se haya usado en ese ordenador. Si en el aula falla internet, abre antes en cada equipo lo que vayas a necesitar o usa la [versión de escritorio](/ecosistema/echidnaml/descarga/).
 
 ## Conectar la placa
 
@@ -53,7 +53,7 @@ Los textos y las imágenes con los que entrenas los modelos tampoco salen de tu 
 | Instalación | No hace falta | [Descargar e instalar](/ecosistema/echidnaml/descarga/) |
 | Dónde funciona | Chrome o Chromium | GNU/Linux, Windows y macOS |
 | Conectar la placa | Se elige en el navegador | La detecta sola |
-| Sin conexión a internet | Después de la primera descarga completa | Siempre |
+| Sin conexión a internet | Solo lo que ya se haya usado | Siempre |
 | Para clase | Para probar | Recomendada |
 
 ## Cuéntanos cómo te va
