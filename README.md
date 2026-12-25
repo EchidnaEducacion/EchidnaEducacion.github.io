@@ -103,7 +103,7 @@ Las alternativas valoradas y los motivos de la elección están en [`analisis-pr
 ### Contenido
 
 - [ ] **Recursos docentes** (`/docentes/`), material a material: terminar las diapositivas (PDF) y la programación didáctica de Proyectos de inicio con EchidnaML (hoy «Próximamente»; al terminarlas, poner su `url` en `recursos.yaml`) y añadir los demás materiales: situaciones de aprendizaje, Snap! y Otros recursos. Al añadirlos, montar las rutas intermedias de `/docentes/` que faltan en las redirecciones ([pendiente](redirecciones.md#pendiente)).
-- [ ] **EchidnaML online (beta)**: cuando se reduzca la descarga de la primera visita ([echidnaml#118](https://github.com/EchidnaEducacion/echidnaml/issues/118)), actualizar los 200 MB que cita [su página](web/src/content/paginas/es/ecosistema/echidnaml/version-online.md). Cuando deje de ser beta, quitar el aviso de la página y «(beta)» del botón de la portada.
+- [ ] **EchidnaML online (beta)**: cuando deje de ser beta, quitar el aviso de [su página](web/src/content/paginas/es/ecosistema/echidnaml/version-online.md) y «(beta)» del botón de la portada.
 - [ ] **Materiales alumnado por hacer**: por ahora solo hay 8 materiales; faltan otros proyectos, Snap!, etc.
 - [ ] **Snap!** (1.4.2): la página explica cómo empezar, el Conector S4A y la Biblioteca Echidna (en pruebas). Faltan terminar de probar la biblioteca (repo `S4A-EchidnaBlack2C`; su README pide el firmware SA5 Firmata, pero funciona con StandardFirmata, como dice la web: corregirlo allí) y una guía para el aula.
 - [ ] **Imágenes de las tarjetas**: buscar una imagen para las tarjetas que hoy salen sin ella (las de EchidnaML ya la tienen). Se pone en el campo `image` de cada página.

@@ -31,7 +31,7 @@ Si eliges el modo claro u oscuro, la web lo recuerda guardándolo en tu propio n
 
 [EchidnaML online](/ecosistema/echidnaml/version-online/) funciona en tu propio navegador. Los proyectos, y los textos, imágenes y números con los que entrenas los modelos, no se envían a ningún servidor: se quedan en tu equipo.
 
-- **Qué guarda en el navegador**: una copia del programa, para poder usarlo sin conexión, y tus preferencias, como el idioma, los colores o la cámara elegida. También puede guardar datos del último modelo que hayas entrenado.
+- **Qué guarda en el navegador**: las partes del programa que vas usando, para no tener que descargarlas otra vez, y tus preferencias, como el idioma, los colores o la cámara elegida. También puede guardar datos del último modelo que hayas entrenado.
 - **Cámara, micrófono y placa**: solo se usan si das permiso en el navegador, y puedes retirarlo cuando quieras. Las imágenes y los sonidos no salen de tu equipo.
 
 Para borrar lo guardado, elimina los datos de `echidna.es` en los ajustes del navegador. Hazlo sobre todo si compartes el ordenador.
